@@ -375,7 +375,8 @@ details.faq .answer p:last-child { margin-bottom: 0; }
 .person .body p:last-child { margin-bottom: 0; }
 @media (max-width: 700px) {
   .person { grid-template-columns: 1fr; }
-  .person .photo { max-height: 420px; }
+  .person .photo { aspect-ratio: 4 / 3; }
+  .person .photo img { object-position: 50% 30%; }
   .person .body { padding: 22px 24px; }
 }
 .person .role { color: var(--accent); font-weight: 600; margin-bottom: .6em; }
