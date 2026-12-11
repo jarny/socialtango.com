@@ -4,26 +4,27 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Class times, venue and cost | Social Tango Hub</title>
-  <meta name="description" content="Argentine tango classes on Tuesdays at Brunswick Neighbourhood House. First class free, then $20 per evening. No booking or partner needed.">
+  <meta name="description" content="Argentine tango classes on Thursday nights at Princes Hill Community Centre, from 21 January 2027. First class free, then $20 per evening. No booking or partner needed.">
   <link rel="canonical" href="https://socialtango.com/classes.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Social Tango Hub">
-  <meta property="og:title" content="Tango classes on Tuesdays in Brunswick">
+  <meta property="og:title" content="Tango classes on Thursdays in Princes Hill">
   <meta property="og:description" content="First class free, then $20 per evening. No booking or partner needed.">
   <meta property="og:url" content="https://socialtango.com/classes.html">
   <meta property="og:image" content="https://socialtango.com/images/share.jpg">
   <meta name="theme-color" content="#010e17">
   <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
   <link rel="icon" type="image/png" href="images/favicon-32.png">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/site.css">
-  <script src="js/site.js" defer></script>
+  <link rel="stylesheet" href="css/site.css?v=4">
+  <script src="js/site.js?v=4" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="./" aria-label="Social Tango Hub home"><img src="images/logo-horizontal.png" alt="Social Tango Hub" width="160" height="38"></a>
+    <a class="brand" href="./" aria-label="Social Tango Hub home"><img src="images/logo.svg" alt="Social Tango Hub" width="184" height="40"></a>
     <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
@@ -42,31 +43,38 @@
     <div class="bg"><img src="images/practice-1400.jpg" alt=""></div>
     <div class="wrap">
       <p class="eyebrow">Classes</p>
-      <h1>Tuesdays in Brunswick</h1>
-      <p class="lead">Two classes every Tuesday evening. New? Come to Tango Fundamentals. Your first class is free.</p>
+      <!-- The Tuesday version shows until 22 December 2026, then js/site.js swaps in the Thursday version -->
+      <h1 data-until="2026-12-22">Tuesdays in Brunswick</h1>
+      <p class="lead" data-until="2026-12-22">Two classes every Tuesday evening at Brunswick Neighbourhood House, until 22 December. New? Come to Tango Fundamentals. Your first class is free.</p>
+      <h1 data-from="2026-12-23" hidden>Thursdays in Princes Hill</h1>
+      <p class="lead" data-from="2026-12-23" hidden>Two classes every Thursday evening from 21 January 2027. New? Come to Tango Fundamentals. Your first class is free.</p>
     </div>
   </section>
 
   <section class="section">
     <div class="wrap">
+      <div class="notice reveal" data-until="2027-01-20">
+        <p><strong>From 21 January 2027:</strong> classes move to Thursdays, same times, at <a href="https://www.google.com/maps/search/?api=1&amp;query=Princes+Hill+Community+Centre+Melbourne" target="_blank" rel="noopener">Princes Hill Community Centre</a>. After 22 December we take a summer break until then.</p>
+      </div>
+
       <dl class="facts reveal">
-        <div><dt>When</dt><dd>Tuesdays<small>6.30–7.30pm and 7.30–9pm</small></dd></div>
-        <div><dt>Where</dt><dd><a href="https://maps.app.goo.gl/QtCMgJnS5KJNQRi16" target="_blank" rel="noopener">Brunswick Neighbourhood House</a><small>24 Nov to 22 Dec 2026</small></dd></div>
+        <div><dt>When</dt><dd><span data-until="2026-12-22">Tuesdays</span><span data-from="2026-12-23" hidden>Thursdays</span><small>6.30–7.30pm and 7.30–9pm</small></dd></div>
+        <div><dt>Where</dt><dd><span data-until="2026-12-22"><a href="https://maps.app.goo.gl/QtCMgJnS5KJNQRi16" target="_blank" rel="noopener">Brunswick Neighbourhood House</a><small>Until 22 December</small></span><span data-from="2026-12-23" hidden><a href="https://www.google.com/maps/search/?api=1&amp;query=Princes+Hill+Community+Centre+Melbourne" target="_blank" rel="noopener">Princes Hill Community Centre</a><small>From Thursday 21 January 2027</small></span></dd></div>
         <div><dt>Cost</dt><dd>First class free<small>Then $20 per evening, cash or card</small></dd></div>
         <div><dt>Booking</dt><dd>Not needed<small>Just come along</small></dd></div>
       </dl>
 
       <div class="cards">
-        <article class="card highlight reveal">
-          <p class="meta">7.30–9pm · Start here</p>
-          <h3>Tango Fundamentals</h3>
-          <p>The beginner class. We start with walking together and the embrace, then add the core elements of tango one at a time. No partner, no experience and no steps to memorise.</p>
-          <p><a href="./#class">What happens in a class →</a></p>
-        </article>
         <article class="card reveal d1">
           <p class="meta">6.30–7.30pm</p>
           <h3>Tango Elements &amp; Combinations</h3>
           <p>Builds on the fundamentals: more elements of tango, and ways to combine them freely as you improvise with a partner.</p>
+        </article>
+        <article class="card highlight reveal">
+          <p class="meta">7.30–9pm · Start here</p>
+          <h3>Tango Fundamentals</h3>
+          <p>The beginner class. We start with walking together and the embrace, then add the core elements of tango one at a time. No partner or experience needed. No steps to memorise.</p>
+          <p><a href="./#class">What happens in a class →</a></p>
         </article>
       </div>
     </div>
@@ -79,7 +87,7 @@
         <ul class="ticks">
           <li><strong>Come on your own or with someone.</strong> We rotate partners, so you don't need to bring one.</li>
           <li><strong>Wear comfortable clothes and shoes.</strong> Smooth soles that let you pivot work best; avoid grippy sneakers.</li>
-          <li><strong>No booking needed.</strong> Turn up on a Tuesday and tell us it's your first class. It's free.</li>
+          <li><strong>No booking needed.</strong> Turn up on the night and tell us it's your first class. It's free.</li>
           <li><strong>Pay in person after that.</strong> $20 per evening, by cash or card.</li>
         </ul>
         <p>Questions first? Read the <a href="faq.html">FAQ</a> or <a href="contact.html">get in touch</a>.</p>
@@ -92,9 +100,8 @@
   <section class="section">
     <div class="wrap">
       <div class="card reveal">
-        <h3>After 22 December</h3>
-        <p>The venue for classes after 22 December hasn't been set yet. Follow us on <a href="https://www.instagram.com/socialtangohub/" target="_blank" rel="noopener">Instagram</a> or check back here for updates.</p>
-        <p>Looking for more tango in the meantime? The <a href="https://tangoclub.melbourne/melbourne-tango-calendar/" target="_blank" rel="noopener">Melbourne Tango Calendar</a> lists classes, practicas and milongas across the city.</p>
+        <h3>More tango in Melbourne</h3>
+        <p>Want more dancing, or something to do over the summer break? The <a href="https://tangoclub.melbourne/melbourne-tango-calendar/" target="_blank" rel="noopener">Melbourne Tango Calendar</a> lists classes, practicas and milongas across the city.</p>
       </div>
     </div>
   </section>
@@ -104,7 +111,7 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <img src="images/logo-horizontal.png" alt="Social Tango Hub" width="168" height="40">
+        <img src="images/logo.svg" alt="Social Tango Hub" width="184" height="40">
         <p>Argentine tango classes in Melbourne.<br>Beginners always welcome.</p>
         <div class="socials">
           <a href="https://www.instagram.com/socialtangohub/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
@@ -123,8 +130,9 @@
       <div>
         <h4>Classes</h4>
         <ul>
-          <li>Tuesdays 6.30–9pm</li>
-          <li><a href="https://maps.app.goo.gl/QtCMgJnS5KJNQRi16" target="_blank" rel="noopener">Brunswick Neighbourhood House</a></li>
+          <li>Thursdays 6.30–9pm, from 21 Jan 2027</li>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Princes+Hill+Community+Centre+Melbourne" target="_blank" rel="noopener">Princes Hill Community Centre</a></li>
+          <li data-until="2026-12-22">Until 22 Dec: Tuesdays at <a href="https://maps.app.goo.gl/QtCMgJnS5KJNQRi16" target="_blank" rel="noopener">Brunswick Neighbourhood House</a></li>
           <li>First class free</li>
         </ul>
       </div>

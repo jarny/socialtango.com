@@ -28,6 +28,19 @@
     });
   }
 
+  // Dated content (Melbourne time):
+  //   data-until="YYYY-MM-DD"  shown up to the end of that day, then hidden
+  //   data-from="YYYY-MM-DD"   hidden (give it the hidden attribute in the HTML) until that day starts
+  var now = Date.now();
+  document.querySelectorAll('[data-until]').forEach(function (el) {
+    var end = Date.parse(el.getAttribute('data-until') + 'T23:59:59+11:00');
+    if (!isNaN(end) && now > end) el.hidden = true;
+  });
+  document.querySelectorAll('[data-from]').forEach(function (el) {
+    var start = Date.parse(el.getAttribute('data-from') + 'T00:00:00+11:00');
+    if (!isNaN(start)) el.hidden = now < start;
+  });
+
   if (!('IntersectionObserver' in window)) {
     document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
     return;
@@ -70,11 +83,12 @@
     railVisibility();
   }
 
-  // Class steps: swap the sticky photo as each step reaches the middle of the screen
-  var steps = document.querySelectorAll('.step[data-img]');
-  var frameImgs = document.querySelectorAll('.steps-media .frame img');
-  var counter = document.querySelector('.steps-media .counter');
-  if (steps.length) {
+  // Step sections: in each one, swap the sticky photo as a step reaches the middle of the screen
+  document.querySelectorAll('.steps-layout').forEach(function (layout) {
+    var steps = layout.querySelectorAll('.step[data-img]');
+    var frameImgs = layout.querySelectorAll('.steps-media .frame img');
+    var counter = layout.querySelector('.steps-media .counter');
+    if (!steps.length) return;
     var stepObserver = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (!entry.isIntersecting) return;
@@ -86,5 +100,5 @@
       });
     }, { rootMargin: '-45% 0px -50% 0px' });
     steps.forEach(function (s) { stepObserver.observe(s); });
-  }
+  });
 })();
