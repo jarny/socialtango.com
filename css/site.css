@@ -374,8 +374,8 @@ details.faq .answer p:last-child { margin-bottom: 0; }
 .person .body { padding: 28px 32px; }
 .person .body p:last-child { margin-bottom: 0; }
 @media (max-width: 700px) {
-  .person { grid-template-columns: 1fr; }
-  .person .photo { aspect-ratio: 4 / 3; }
+  .person { grid-template-columns: minmax(0, 1fr); }
+  .person .photo { aspect-ratio: 4 / 3; min-height: 0; overflow: hidden; }
   .person .photo img { object-position: 50% 30%; }
   .person .body { padding: 22px 24px; }
 }
